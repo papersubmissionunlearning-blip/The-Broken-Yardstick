@@ -1,8 +1,16 @@
-# The-Broken-Yardstick
+# 1. Download Datasets
+
+### 1.1 Downloading the MUCAC Dataset
+
+To download the MUCAC dataset, run the following script:
+
+```bash
 python download_mucac.py
+```
 
 Ensure that the dataset is organized in the following directory structure:
 
+```
 data/MUCAC
 ├── CelebAMask-HQ
 │   ├── CelebA-HQ-img
@@ -12,20 +20,19 @@ data/MUCAC
 │   ├── CelebAMask-HQ-pose-anno.txt
 ├── CelebA-HQ-attribute.txt
 ├── CelebA-HQ-identity.txt
+```
 
-
-````python
+```python
 !python download_mucac.py
-````
+```
 
 ### 1.2 Downloading the Remaining Datasets
 
 The remaining datasets are going to be downloaded by library call automatically, so there is no need to perform additional steps.
 
-
 # 2. Train the Base Model
 
-First, the base models need to be trained.  
+First, the base models need to be trained.
 
 ---
 
@@ -42,10 +49,9 @@ First, the base models need to be trained.
 - `Mnist` — 10 classes
 - `MUCAC` — 2 classes
 
-
-````python
+```python
 !python train_model.py -net "ResNet18" -dataset "Cifar10" -classes 10
-````
+```
 
 ## 3. Perform Data Splits
 
@@ -63,14 +69,9 @@ Make sure to invoke this function **immediately after loading the train set** in
 | `seeds`             | `list(range(1, 11))`  | Use 10 different seeds for robustness                                |
 | `output_csv_path`   | `"splits/split_indices_Cifar10.csv"` | Change accordingly to dataset name (e.g., `split_indices_Mnist.csv`) |
 
-
-
 **Note**: Since the splits are already generated and included in the `source` folder, you may **omit this step (3)**.
 
 ## 4. Start Unlearning
-
-
-
 
 ### 4.1 Change Weight Path
 
@@ -87,12 +88,11 @@ Update the `default_weight_path` in `main.py` using the correct path based on yo
 | `MNIST`   | `AllCNN`  | `AllCNN-MNIST-4-best.pth`             |
 | `MUCAC`   | `ResNet18`| `ResNet18-MUCAC-30-best.pth`           |
 
-Pass the corrected values into :
+Pass the corrected values into:
 
-````python
+```python
 default_weight_path = os.path.join(current_dir, "checkpoint", "<ModelName>", "<Filename>.pth")
-
-
+```
 
 ### 4.2 Change Parameters for Dataset Split Configuration
 
@@ -119,7 +119,8 @@ Update the following values in `main.py` when calling:
 
 ### 4.3 Run the Experiments
 
-Change the arguments accordingly
+Change the arguments accordingly.
+
 ### Allowed Values
 
 **`-net` (Model Architectures):**
@@ -132,7 +133,6 @@ Change the arguments accordingly
 - `Cifar20` — 20 classes
 - `Mnist` — 10 classes
 - `MUCAC` — 2 classes
-
 
 ```python
 methods = ["baseline",
@@ -160,7 +160,6 @@ The `-ret_perc` parameter controls the percentage of the **forget set** that is 
 
 Refer to the paper for details on how these retraining configurations are used in evaluation.
 
-
 ```python
 for i in range(1, 11):
   output_file = f"Results_<datasetname>_<modelname>/retrain75_mucac_resnet_seed_{i}.txt"
@@ -181,7 +180,7 @@ For each folder generated during unlearning runs, execute the script below. Upda
 
 ### Step 2: Calculate MIAU Scores per Seed
 
-Next, compute $f_i$, $MUS_i$ , and $MIAU$  scores across different seeds using the script below.
+Next, compute $f_i$, $MUS_i$, and $MIAU$ scores across different seeds using the script below.
 Make sure to update `csv_path` variable to the correct converted CSV file and `final_df.to_csv(...)` to the desired output file name.
 
 ```python
@@ -192,39 +191,32 @@ Make sure to update `csv_path` variable to the correct converted CSV file and `f
 
 Use the following scripts to generate plots and tables for analyzing unlearning results.
 
-- **`box_plots_baseline_retrain.py`**  
-  - Generates box plots comparing MIA score distributions (Forget vs Retain, Forget vs Test, Retain vs Test) before and after unlearning.  
+- **`box_plots_baseline_retrain.py`**
+  - Generates box plots comparing MIA score distributions (Forget vs Retain, Forget vs Test, Retain vs Test) before and after unlearning.
   - Make sure to update the `files` dictionary and `plt.savefig()` path.
-
-
 
 ```python
 !python box_plots_baseline_retrain.py
 ```
 
-- **`bargraph_retrains.py`**  
-  - Plots average MIAU scores across 10 random seeds for 25%, 50%, and 75% retraining levels.  
+- **`bargraph_retrains.py`**
+  - Plots average MIAU scores across 10 random seeds for 25%, 50%, and 75% retraining levels.
   - Update the `files` dictionary and `plt.savefig()` path.
-
-
-
 
 ```python
 !python bargraph_retrains.py
 ```
 
-- **`p_value_heatmap.py`**  
-  - Creates a heatmap of one-sided p-values from paired t-tests comparing MIAU scores between retraining levels.  
+- **`p_value_heatmap.py`**
+  - Creates a heatmap of one-sided p-values from paired t-tests comparing MIAU scores between retraining levels.
   - Update the `files` dictionary and `plt.savefig()` path.
-
 
 ```python
 !python p_value_heatmap.py
 ```
 
-
-- **`latex_tables_generation.py`**  
-  - Generates LaTeX-formatted tables summarizing accuracy, MIAU scores, and other metrics.  
+- **`latex_tables_generation.py`**
+  - Generates LaTeX-formatted tables summarizing accuracy, MIAU scores, and other metrics.
   - Change the `files` dictionary and `with open(...)` output file path.
 
 ```python
