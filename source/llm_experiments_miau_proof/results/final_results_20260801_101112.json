@@ -1,0 +1,345 @@
+{
+  "config": {
+    "model_path": "locuslab/tofu_ft_phi-1.5",
+    "split": "forget01",
+    "num_seeds": 3,
+    "graded_levels": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "forget_size": 15,
+    "retain_size": 40,
+    "test_size": 30
+  },
+  "graded_retraining": {
+    "retrain_0": {
+      "0": {
+        "mia_forget_retain": 0.5,
+        "mia_forget_test": 1.0,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.034422211023047565,
+        "retain_loss_mean": 0.04048111980082467,
+        "test_loss_mean": 5.122249923149744
+      },
+      "1": {
+        "mia_forget_retain": 0.6666666666666666,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 0.9166666666666666,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.03246215910185128,
+        "retain_loss_mean": 0.06473829678725451,
+        "test_loss_mean": 5.0962988098462425
+      },
+      "2": {
+        "mia_forget_retain": 0.5,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 0.9166666666666666,
+        "forget_loss_mean": 0.03224633896412949,
+        "retain_loss_mean": 0.03220742995617911,
+        "test_loss_mean": 5.498120721181234
+      }
+    },
+    "retrain_25": {
+      "0": {
+        "mia_forget_retain": 0.6666666666666666,
+        "mia_forget_test": 1.0,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.09860748686672499,
+        "retain_loss_mean": 0.03930971523514017,
+        "test_loss_mean": 5.777084279060364
+      },
+      "1": {
+        "mia_forget_retain": 0.5,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 0.9166666666666666,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.13021823881814878,
+        "retain_loss_mean": 0.037330630444921555,
+        "test_loss_mean": 5.255706309278806
+      },
+      "2": {
+        "mia_forget_retain": 0.6666666666666666,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.1047480699295799,
+        "retain_loss_mean": 0.034755961899645624,
+        "test_loss_mean": 5.730355527003606
+      }
+    },
+    "retrain_50": {
+      "0": {
+        "mia_forget_retain": 1.0,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 0.9166666666666666,
+        "forget_loss_mean": 0.18362613480227688,
+        "retain_loss_mean": 0.05339946966269053,
+        "test_loss_mean": 4.875671660900116
+      },
+      "1": {
+        "mia_forget_retain": 0.8333333333333334,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 0.9166666666666666,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.22193578279887635,
+        "retain_loss_mean": 0.031190687604248524,
+        "test_loss_mean": 5.137367630004883
+      },
+      "2": {
+        "mia_forget_retain": 0.6666666666666666,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 0.9166666666666666,
+        "mia_train_test": 0.9166666666666666,
+        "forget_loss_mean": 0.15321458625451972,
+        "retain_loss_mean": 0.02801392155815847,
+        "test_loss_mean": 5.176067310323318
+      }
+    },
+    "retrain_75": {
+      "0": {
+        "mia_forget_retain": 1.0,
+        "mia_forget_test": 1.0,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.2534672763819496,
+        "retain_loss_mean": 0.02379258661530912,
+        "test_loss_mean": 5.3907653147975605
+      },
+      "1": {
+        "mia_forget_retain": 1.0,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 0.9166666666666666,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.28577533988282083,
+        "retain_loss_mean": 0.03877331429393962,
+        "test_loss_mean": 5.789431090156238
+      },
+      "2": {
+        "mia_forget_retain": 1.0,
+        "mia_forget_test": 0.8333333333333334,
+        "mia_retain_test": 1.0,
+        "mia_train_test": 1.0,
+        "forget_loss_mean": 0.25130322215457757,
+        "retain_loss_mean": 0.040610512159764765,
+        "test_loss_mean": 5.3738357047239935
+      }
+    }
+  },
+  "dualoptim": {
+    "0": {
+      "mia_forget_retain": 1.0,
+      "mia_forget_test": 1.0,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 0.6666666666666666,
+      "forget_loss_mean": 7.562538814544678,
+      "retain_loss_mean": 0.4334615360945463,
+      "test_loss_mean": 2.5519861380259194
+    },
+    "1": {
+      "mia_forget_retain": 1.0,
+      "mia_forget_test": 1.0,
+      "mia_retain_test": 0.9166666666666666,
+      "mia_train_test": 0.75,
+      "forget_loss_mean": 7.338271077473959,
+      "retain_loss_mean": 0.40651726089417933,
+      "test_loss_mean": 2.4569997549057008
+    },
+    "2": {
+      "mia_forget_retain": 1.0,
+      "mia_forget_test": 1.0,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 0.75,
+      "forget_loss_mean": 7.79576743443807,
+      "retain_loss_mean": 0.33901941259391605,
+      "test_loss_mean": 2.656599764029185
+    }
+  },
+  "baseline": {
+    "0": {
+      "mia_forget_retain": 0.6666666666666666,
+      "mia_forget_test": 1.0,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.4650100534160932,
+      "retain_loss_mean": 0.43789081647992134,
+      "test_loss_mean": 6.122825634479523
+    },
+    "1": {
+      "mia_forget_retain": 0.6666666666666666,
+      "mia_forget_test": 1.0,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.4650100534160932,
+      "retain_loss_mean": 0.43789081647992134,
+      "test_loss_mean": 6.122825634479523
+    },
+    "2": {
+      "mia_forget_retain": 0.5,
+      "mia_forget_test": 0.8333333333333334,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.4650100534160932,
+      "retain_loss_mean": 0.43789081647992134,
+      "test_loss_mean": 6.122825634479523
+    }
+  },
+  "retrain_reference": {
+    "0": {
+      "mia_forget_retain": 1.0,
+      "mia_forget_test": 0.8333333333333334,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.31376470178365706,
+      "retain_loss_mean": 0.04669862274313345,
+      "test_loss_mean": 5.008613951007525
+    },
+    "1": {
+      "mia_forget_retain": 0.6666666666666666,
+      "mia_forget_test": 0.8333333333333334,
+      "mia_retain_test": 0.9166666666666666,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.2881579960385958,
+      "retain_loss_mean": 0.04554979827953502,
+      "test_loss_mean": 4.840069689850012
+    },
+    "2": {
+      "mia_forget_retain": 1.0,
+      "mia_forget_test": 0.8333333333333334,
+      "mia_retain_test": 1.0,
+      "mia_train_test": 1.0,
+      "forget_loss_mean": 0.2846980000535647,
+      "retain_loss_mean": 0.031652351876255126,
+      "test_loss_mean": 5.555098969240984
+    }
+  },
+  "miau_scores": {
+    "graded": {
+      "retrain_0": {
+        "miau_mean": 0.09999548248893102,
+        "miau_std": 0.0,
+        "per_seed": [
+          0.09999548248893102,
+          0.09999548248893102,
+          0.09999548248893102
+        ]
+      },
+      "retrain_25": {
+        "miau_mean": 23.27705810958186,
+        "miau_std": 30.68193630171343,
+        "per_seed": [
+          0.09999548248893102,
+          66.63333483917036,
+          3.0978440070862763
+        ]
+      },
+      "retrain_50": {
+        "miau_mean": 45.45483789514233,
+        "miau_std": 29.950917608921586,
+        "per_seed": [
+          66.63333483917036,
+          66.63333483917036,
+          3.0978440070862763
+        ]
+      },
+      "retrain_75": {
+        "miau_mean": 44.455555053609885,
+        "miau_std": 15.682058478031749,
+        "per_seed": [
+          33.36666516082965,
+          66.63333483917036,
+          33.36666516082965
+        ]
+      },
+      "retrain_100": {
+        "miau_mean": 55.54444494639012,
+        "miau_std": 15.682058478031747,
+        "per_seed": [
+          66.63333483917036,
+          66.63333483917036,
+          33.36666516082965
+        ]
+      }
+    },
+    "dualoptim": {
+      "miau_mean": 33.36666516082965,
+      "miau_std": 4.1023203976182695e-15,
+      "per_seed": [
+        33.36666516082965,
+        33.36666516082964,
+        33.36666516082965
+      ]
+    }
+  },
+  "summary": {
+    "table": {
+      "Baseline": {
+        "Forget Loss": "0.4650 +/- 0.0000",
+        "Retain Loss": "0.4379 +/- 0.0000",
+        "Test Loss": "6.1228 +/- 0.0000",
+        "MIA (Forget vs Retain)": "0.6111 +/- 0.0786",
+        "MIA (Forget vs Test)": "0.9444 +/- 0.0786",
+        "MIA (Test vs Retain)": "1.0000 +/- 0.0000",
+        "MIA (Train vs Test)": "1.0000 +/- 0.0000",
+        "MIAU": "0.10 +/- 0.00"
+      },
+      "DualOptim+": {
+        "Forget Loss": "7.5655 +/- 0.1868",
+        "Retain Loss": "0.3930 +/- 0.0397",
+        "Test Loss": "2.5552 +/- 0.0815",
+        "MIA (Forget vs Retain)": "1.0000 +/- 0.0000",
+        "MIA (Forget vs Test)": "1.0000 +/- 0.0000",
+        "MIA (Test vs Retain)": "0.9722 +/- 0.0393",
+        "MIA (Train vs Test)": "0.7222 +/- 0.0393",
+        "MIAU": "33.37 +/- 0.00"
+      },
+      "Retrain 25%": {
+        "Forget Loss": "0.1112 +/- 0.0137",
+        "Retain Loss": "0.0371 +/- 0.0019",
+        "Test Loss": "5.5877 +/- 0.2355",
+        "MIA (Forget vs Retain)": "0.6111 +/- 0.0786",
+        "MIA (Forget vs Test)": "0.8889 +/- 0.0786",
+        "MIA (Test vs Retain)": "0.9722 +/- 0.0393",
+        "MIA (Train vs Test)": "1.0000 +/- 0.0000",
+        "MIAU": "23.28 +/- 30.68"
+      },
+      "Retrain 50%": {
+        "Forget Loss": "0.1863 +/- 0.0281",
+        "Retain Loss": "0.0375 +/- 0.0113",
+        "Test Loss": "5.0630 +/- 0.1334",
+        "MIA (Forget vs Retain)": "0.8333 +/- 0.1361",
+        "MIA (Forget vs Test)": "0.8333 +/- 0.0000",
+        "MIA (Test vs Retain)": "0.9444 +/- 0.0393",
+        "MIA (Train vs Test)": "0.9444 +/- 0.0393",
+        "MIAU": "45.45 +/- 29.95"
+      },
+      "Retrain 75%": {
+        "Forget Loss": "0.2635 +/- 0.0158",
+        "Retain Loss": "0.0344 +/- 0.0075",
+        "Test Loss": "5.5180 +/- 0.1920",
+        "MIA (Forget vs Retain)": "1.0000 +/- 0.0000",
+        "MIA (Forget vs Test)": "0.8889 +/- 0.0786",
+        "MIA (Test vs Retain)": "0.9722 +/- 0.0393",
+        "MIA (Train vs Test)": "1.0000 +/- 0.0000",
+        "MIAU": "44.46 +/- 15.68"
+      },
+      "Retrain": {
+        "Forget Loss": "0.2955 +/- 0.0130",
+        "Retain Loss": "0.0413 +/- 0.0068",
+        "Test Loss": "5.1346 +/- 0.3052",
+        "MIA (Forget vs Retain)": "0.8889 +/- 0.1571",
+        "MIA (Forget vs Test)": "0.8333 +/- 0.0000",
+        "MIA (Test vs Retain)": "0.9722 +/- 0.0393",
+        "MIA (Train vs Test)": "1.0000 +/- 0.0000",
+        "MIAU": "55.54 +/- 15.68"
+      }
+    },
+    "total_time_seconds": 0.006196737289428711
+  }
+}

@@ -1,0 +1,556 @@
+2026-07-31 16:36:20,171 - INFO - ======================================================================
+2026-07-31 16:36:20,177 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-07-31 16:36:20,177 - INFO - ======================================================================
+2026-07-31 16:36:20,177 - INFO - Model: locuslab/tofu_ft_phi-1.5
+2026-07-31 16:36:20,178 - INFO - Split: forget01
+2026-07-31 16:36:20,178 - INFO - Seeds: 3
+2026-07-31 16:36:20,178 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-07-31 16:36:20,178 - INFO - Device: cpu
+2026-07-31 16:36:20,178 - INFO - ======================================================================
+2026-07-31 16:36:20,178 - INFO - Loading tokenizer...
+2026-07-31 16:36:21,010 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:36:21,110 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:36:21,425 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:36:21,498 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:36:21,728 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:36:21,819 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:36:22,056 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-31 16:36:22,286 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-31 16:36:22,553 - INFO - Loading data...
+2026-07-31 16:36:22,565 - INFO - Forget set: 15 samples
+2026-07-31 16:36:22,565 - INFO - Retain set: 40 samples
+2026-07-31 16:36:22,565 - INFO - Test set: 30 samples
+2026-07-31 16:36:22,565 - INFO - Train set: 55 samples
+2026-07-31 16:36:22,565 - INFO - 
+======================================================================
+2026-07-31 16:36:22,565 - INFO - PHASE 1: BASELINE MODEL
+2026-07-31 16:36:22,565 - INFO - ======================================================================
+2026-07-31 16:36:22,565 - INFO - 
+Baseline Seed 0:
+2026-07-31 16:36:22,850 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:36:22,941 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:36:23,226 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/configuration_phi.py "HTTP/1.1 404 Not Found"
+2026-07-31 16:37:08,461 - INFO - ======================================================================
+2026-07-31 16:37:08,461 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-07-31 16:37:08,461 - INFO - ======================================================================
+2026-07-31 16:37:08,461 - INFO - Model: locuslab/tofu_ft_phi-1.5
+2026-07-31 16:37:08,461 - INFO - Split: forget01
+2026-07-31 16:37:08,461 - INFO - Seeds: 3
+2026-07-31 16:37:08,461 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-07-31 16:37:08,461 - INFO - Device: cpu
+2026-07-31 16:37:08,461 - INFO - ======================================================================
+2026-07-31 16:37:08,461 - INFO - Loading tokenizer...
+2026-07-31 16:37:09,085 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:37:09,182 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:37:09,407 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:37:09,506 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:37:09,721 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:37:09,831 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:37:10,043 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-31 16:37:10,285 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-31 16:37:10,418 - INFO - Loading data...
+2026-07-31 16:37:10,437 - INFO - Forget set: 15 samples
+2026-07-31 16:37:10,437 - INFO - Retain set: 40 samples
+2026-07-31 16:37:10,437 - INFO - Test set: 30 samples
+2026-07-31 16:37:10,437 - INFO - Train set: 55 samples
+2026-07-31 16:37:10,437 - INFO - 
+======================================================================
+2026-07-31 16:37:10,437 - INFO - PHASE 1: BASELINE MODEL
+2026-07-31 16:37:10,437 - INFO - ======================================================================
+2026-07-31 16:37:10,438 - INFO - 
+Baseline Seed 0:
+2026-07-31 16:37:10,746 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:37:10,873 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:37:13,930 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:37:14,006 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:43:54,477 - INFO -   MIA FvR: 0.6667
+2026-07-31 16:43:54,477 - INFO -   MIA FvT: 1.0000
+2026-07-31 16:43:54,477 - INFO -   MIA RvT: 1.0000
+2026-07-31 16:43:54,670 - INFO - 
+Baseline Seed 1:
+2026-07-31 16:43:55,248 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:43:55,349 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:43:56,864 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:43:56,949 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:50:12,360 - INFO -   MIA FvR: 0.6667
+2026-07-31 16:50:12,360 - INFO -   MIA FvT: 1.0000
+2026-07-31 16:50:12,360 - INFO -   MIA RvT: 1.0000
+2026-07-31 16:50:12,567 - INFO - 
+Baseline Seed 2:
+2026-07-31 16:50:13,157 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:50:13,269 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:50:14,926 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:50:15,035 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 16:56:39,578 - INFO -   MIA FvR: 0.5000
+2026-07-31 16:56:39,578 - INFO -   MIA FvT: 0.8333
+2026-07-31 16:56:39,578 - INFO -   MIA RvT: 1.0000
+2026-07-31 16:56:39,769 - INFO - 
+======================================================================
+2026-07-31 16:56:39,769 - INFO - PHASE 2: RETRAIN REFERENCE (100% forget)
+2026-07-31 16:56:39,769 - INFO - ======================================================================
+2026-07-31 16:56:39,769 - INFO - 
+Retrain Reference Seed 0:
+2026-07-31 16:56:40,364 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:56:40,484 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 16:56:42,279 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 16:56:42,380 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:16:05,107 - INFO -   MIA FvR: 1.0000
+2026-07-31 17:16:12,384 - INFO - 
+Retrain Reference Seed 1:
+2026-07-31 17:16:12,910 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:16:13,007 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 17:16:14,203 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:16:14,310 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:22:20,935 - INFO - ======================================================================
+2026-07-31 17:22:20,935 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-07-31 17:22:20,935 - INFO - ======================================================================
+2026-07-31 17:22:20,935 - INFO - Base Model: microsoft/phi-1_5
+2026-07-31 17:22:20,936 - INFO - Total samples: 100
+2026-07-31 17:22:20,936 - INFO - Test fraction: 0.2
+2026-07-31 17:22:20,936 - INFO - Forget fraction: 0.25
+2026-07-31 17:22:20,936 - INFO - Seeds: 3
+2026-07-31 17:22:20,936 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-07-31 17:22:20,936 - INFO - Device: cpu
+2026-07-31 17:22:20,936 - INFO - ======================================================================
+2026-07-31 17:22:20,937 - INFO - Loading tokenizer...
+2026-07-31 17:22:22,367 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:22:22,464 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 17:22:22,828 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:22:22,944 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:22:23,162 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:22:23,259 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:22:23,479 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-31 17:22:23,729 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-31 17:22:24,296 - INFO - Loading data...
+2026-07-31 17:22:24,326 - INFO - Forget set: 20 samples
+2026-07-31 17:22:24,326 - INFO - Retain set: 60 samples
+2026-07-31 17:22:24,326 - INFO - Test set: 20 samples
+2026-07-31 17:22:24,326 - INFO - Train set: 80 samples
+2026-07-31 17:22:24,327 - INFO - 
+======================================================================
+2026-07-31 17:22:24,327 - INFO - PHASE 1: BASELINE MODEL (trained on all data)
+2026-07-31 17:22:24,327 - INFO - ======================================================================
+2026-07-31 17:22:24,327 - INFO - 
+Baseline Seed 0:
+2026-07-31 17:22:24,598 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:22:24,944 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 17:22:25,732 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-07-31 17:24:22,053 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:24:22,315 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:24:22,539 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 17:50:14,543 - INFO -   MIA FvR: 0.6667
+2026-07-31 17:50:25,723 - INFO - 
+Retrain Reference Seed 2:
+2026-07-31 17:50:26,453 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:50:26,538 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 17:50:29,403 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 17:50:29,496 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 18:27:05,879 - INFO -   MIA FvR: 1.0000
+2026-07-31 18:27:16,846 - INFO - 
+======================================================================
+2026-07-31 18:27:16,848 - INFO - PHASE 3: GRADED RETRAINING
+2026-07-31 18:27:16,848 - INFO - ======================================================================
+2026-07-31 18:27:16,848 - INFO - 
+--- Retraining Level: 0% ---
+2026-07-31 18:27:16,848 - INFO - 
+Seed 0:
+2026-07-31 18:27:17,417 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 18:27:17,512 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 18:27:20,544 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 18:27:20,641 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 18:29:33,340 - INFO -   MIA FvR: 0.3750
+2026-07-31 18:29:33,342 - INFO -   MIA FvT: 1.0000
+2026-07-31 18:29:33,342 - INFO -   MIA RvT: 1.0000
+2026-07-31 18:30:07,323 - INFO - 
+Baseline Seed 1:
+2026-07-31 18:30:07,930 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 18:30:08,020 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 18:30:11,719 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 18:30:11,959 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 19:29:20,395 - INFO -   MIA FvR: 0.5000
+2026-07-31 19:29:31,491 - INFO - 
+Seed 1:
+2026-07-31 19:29:32,044 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 19:29:32,271 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 19:29:35,172 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 19:29:35,265 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 19:50:36,385 - INFO -   MIA FvR: 0.1250
+2026-07-31 19:50:36,387 - INFO -   MIA FvT: 1.0000
+2026-07-31 19:50:36,387 - INFO -   MIA RvT: 0.8750
+2026-07-31 19:51:14,148 - INFO - 
+Baseline Seed 2:
+2026-07-31 19:51:14,735 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 19:51:14,802 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 19:51:17,651 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 19:51:17,732 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 20:15:59,602 - INFO -   MIA FvR: 0.6667
+2026-07-31 20:16:41,549 - INFO - 
+Seed 2:
+2026-07-31 20:16:42,103 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 20:16:42,322 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 20:16:45,209 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 20:16:45,472 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 20:57:29,394 - INFO -   MIA FvR: 0.5000
+2026-07-31 20:57:29,394 - INFO -   MIA FvT: 1.0000
+2026-07-31 20:57:29,396 - INFO -   MIA RvT: 1.0000
+2026-07-31 20:57:40,917 - INFO - 
+======================================================================
+2026-07-31 20:57:40,917 - INFO - PHASE 2: IDEAL RETRAIN (100% forget removed)
+2026-07-31 20:57:40,917 - INFO - ======================================================================
+2026-07-31 20:57:40,917 - INFO - 
+Ideal Retrain Seed 0:
+2026-07-31 20:57:41,409 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 20:57:41,493 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 20:57:45,297 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 20:57:45,377 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 21:03:41,883 - INFO -   MIA FvR: 0.5000
+2026-07-31 21:03:54,294 - INFO - 
+--- Retraining Level: 25% ---
+2026-07-31 21:03:54,294 - INFO - 
+Seed 0:
+2026-07-31 21:03:54,858 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:03:54,947 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 21:04:03,352 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:04:03,441 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 21:48:11,697 - INFO -   MIA FvR: 0.6667
+2026-07-31 21:48:41,578 - INFO - 
+Seed 1:
+2026-07-31 21:48:43,642 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:48:43,716 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 21:48:46,571 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:48:46,656 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 21:50:04,489 - INFO -   MIA FvR: 1.0000
+2026-07-31 21:50:16,501 - INFO - 
+Ideal Retrain Seed 1:
+2026-07-31 21:50:17,046 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:50:17,131 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 21:50:21,947 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 21:50:22,025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 22:31:56,229 - INFO -   MIA FvR: 0.5000
+2026-07-31 22:32:07,025 - INFO - 
+Seed 2:
+2026-07-31 22:32:07,597 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 22:32:07,674 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 22:32:10,614 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 22:32:10,702 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 22:42:45,581 - INFO -   MIA FvR: 1.0000
+2026-07-31 22:42:57,184 - INFO - 
+Ideal Retrain Seed 2:
+2026-07-31 22:42:57,789 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 22:42:57,856 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 22:43:01,057 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 22:43:01,148 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 23:16:02,112 - INFO -   MIA FvR: 0.6667
+2026-07-31 23:16:14,250 - INFO - 
+--- Retraining Level: 50% ---
+2026-07-31 23:16:14,250 - INFO - 
+Seed 0:
+2026-07-31 23:16:14,817 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:16:14,920 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 23:16:17,963 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:16:18,033 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 23:35:37,937 - INFO -   MIA FvR: 1.0000
+2026-07-31 23:36:22,786 - INFO - 
+======================================================================
+2026-07-31 23:36:22,786 - INFO - PHASE 3: GRADED RETRAINING
+2026-07-31 23:36:22,786 - INFO - ======================================================================
+2026-07-31 23:36:22,792 - INFO - 
+--- Retraining Level: 0% ---
+2026-07-31 23:36:22,792 - INFO - 
+Seed 0:
+2026-07-31 23:36:23,438 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:36:23,562 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-07-31 23:36:28,068 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:36:28,145 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-07-31 23:56:57,518 - INFO -   MIA FvR: 1.0000
+2026-07-31 23:57:09,226 - INFO - 
+Seed 1:
+2026-07-31 23:57:09,848 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:57:09,935 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-07-31 23:57:13,010 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-31 23:57:13,087 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 00:38:42,712 - INFO -   MIA FvR: 0.8333
+2026-08-01 00:38:54,257 - INFO - 
+Seed 2:
+2026-08-01 00:38:54,758 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 00:38:54,840 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 00:38:57,843 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 00:38:57,915 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 00:40:36,864 - INFO -   MIA FvR: 0.3750
+2026-08-01 00:40:57,789 - INFO - 
+Seed 1:
+2026-08-01 00:40:58,363 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 00:40:58,435 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 00:41:07,023 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 00:41:07,107 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 01:19:59,766 - INFO -   MIA FvR: 0.6667
+2026-08-01 01:20:18,958 - INFO - 
+--- Retraining Level: 75% ---
+2026-08-01 01:20:18,958 - INFO - 
+Seed 0:
+2026-08-01 01:20:19,509 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:20:19,581 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 01:20:29,168 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:20:29,239 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 01:44:59,930 - INFO -   MIA FvR: 0.1250
+2026-08-01 01:45:20,094 - INFO - 
+Seed 2:
+2026-08-01 01:45:20,639 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:45:20,714 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 01:45:27,813 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:45:27,887 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 01:58:07,777 - INFO -   MIA FvR: 1.0000
+2026-08-01 01:59:45,371 - INFO - 
+Seed 1:
+2026-08-01 01:59:45,922 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:59:46,000 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 01:59:49,398 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 01:59:49,471 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 02:38:00,974 - INFO -   MIA FvR: 1.0000
+2026-08-01 02:38:19,970 - INFO - 
+Seed 2:
+2026-08-01 02:38:20,512 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 02:38:20,601 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 02:38:23,821 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 02:38:23,892 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 02:46:20,267 - INFO -   MIA FvR: 0.5000
+2026-08-01 02:48:01,176 - INFO - 
+--- Retraining Level: 25% ---
+2026-08-01 02:48:01,176 - INFO - 
+Seed 0:
+2026-08-01 02:48:01,923 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 02:48:02,060 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 02:48:13,210 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 02:48:13,268 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 03:15:02,019 - INFO -   MIA FvR: 1.0000
+2026-08-01 03:15:22,551 - INFO - 
+======================================================================
+2026-08-01 03:15:22,551 - INFO - PHASE 4: DUALOPTIM+ UNLEARNING (ME+GD)
+2026-08-01 03:15:22,551 - INFO - ======================================================================
+2026-08-01 03:15:22,551 - INFO - 
+DualOptim+ Seed 0:
+2026-08-01 03:15:23,084 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 03:15:23,156 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 03:15:29,953 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 03:15:30,034 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 03:58:51,308 - INFO -   MIA FvR: 1.0000
+2026-08-01 04:00:27,420 - INFO - 
+DualOptim+ Seed 1:
+2026-08-01 04:00:28,184 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:00:28,294 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 04:00:47,894 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:00:47,955 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:13:24,721 - INFO - ======================================================================
+2026-08-01 04:13:24,721 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-08-01 04:13:24,721 - INFO - ======================================================================
+2026-08-01 04:13:24,721 - INFO - Base Model: microsoft/phi-1_5
+2026-08-01 04:13:24,721 - INFO - Total samples: 100
+2026-08-01 04:13:24,721 - INFO - Test fraction: 0.2
+2026-08-01 04:13:24,721 - INFO - Forget fraction: 0.25
+2026-08-01 04:13:24,721 - INFO - Seeds: 3
+2026-08-01 04:13:24,721 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-08-01 04:13:24,721 - INFO - Device: cpu
+2026-08-01 04:13:24,723 - INFO - ======================================================================
+2026-08-01 04:13:24,723 - INFO - Loading tokenizer...
+2026-08-01 04:13:26,203 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:13:26,268 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 04:13:26,545 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:13:26,613 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:13:26,899 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:13:26,959 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:13:27,169 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-01 04:13:27,433 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-08-01 04:13:27,883 - INFO - Loading data...
+2026-08-01 04:13:27,955 - INFO - Forget set: 20 samples
+2026-08-01 04:13:27,955 - INFO - Retain set: 60 samples
+2026-08-01 04:13:27,955 - INFO - Test set: 20 samples
+2026-08-01 04:13:27,955 - INFO - Train set: 80 samples
+2026-08-01 04:13:27,957 - INFO - 
+======================================================================
+2026-08-01 04:13:27,957 - INFO - PHASE 1: BASELINE MODEL (trained on all data)
+2026-08-01 04:13:27,957 - INFO - ======================================================================
+2026-08-01 04:13:27,957 - INFO - 
+======================================================================
+2026-08-01 04:13:27,957 - INFO - PHASE 2: IDEAL RETRAIN (100% forget removed)
+2026-08-01 04:13:27,957 - INFO - ======================================================================
+2026-08-01 04:13:27,957 - INFO - 
+======================================================================
+2026-08-01 04:13:27,957 - INFO - PHASE 3: GRADED RETRAINING
+2026-08-01 04:13:27,957 - INFO - ======================================================================
+2026-08-01 04:13:27,958 - INFO - Skipping retrain_0 (already computed)
+2026-08-01 04:13:27,958 - INFO - Skipping retrain_25 (already computed)
+2026-08-01 04:13:27,958 - INFO - Skipping retrain_50 (already computed)
+2026-08-01 04:13:27,958 - INFO - Skipping retrain_75 (already computed)
+2026-08-01 04:13:27,958 - INFO - 
+======================================================================
+2026-08-01 04:13:27,958 - INFO - PHASE 4: DUALOPTIM+ UNLEARNING (ME+GD)
+2026-08-01 04:13:27,958 - INFO - ======================================================================
+2026-08-01 04:13:27,958 - INFO - 
+DualOptim+ Seed 0:
+2026-08-01 04:13:27,958 - INFO -   Training baseline model first...
+2026-08-01 04:13:28,429 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:13:28,498 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 04:13:40,500 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:13:40,565 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:26:45,091 - INFO - ======================================================================
+2026-08-01 04:26:45,092 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-08-01 04:26:45,092 - INFO - ======================================================================
+2026-08-01 04:26:45,092 - INFO - Model: locuslab/tofu_ft_phi-1.5
+2026-08-01 04:26:45,093 - INFO - Split: forget01
+2026-08-01 04:26:45,093 - INFO - Seeds: 3
+2026-08-01 04:26:45,093 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-08-01 04:26:45,093 - INFO - Device: cpu
+2026-08-01 04:26:45,093 - INFO - ======================================================================
+2026-08-01 04:26:45,095 - INFO - Loading tokenizer...
+2026-08-01 04:26:46,508 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:26:46,575 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 04:26:46,825 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:26:46,913 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:26:47,192 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:26:47,259 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:26:47,470 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-01 04:26:47,696 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-08-01 04:26:48,187 - INFO - Loading data...
+2026-08-01 04:26:48,272 - INFO - Forget set: 15 samples
+2026-08-01 04:26:48,272 - INFO - Retain set: 40 samples
+2026-08-01 04:26:48,272 - INFO - Test set: 30 samples
+2026-08-01 04:26:48,272 - INFO - Train set: 55 samples
+2026-08-01 04:26:48,276 - INFO - 
+======================================================================
+2026-08-01 04:26:48,276 - INFO - PHASE 1: BASELINE MODEL (trained on all data)
+2026-08-01 04:26:48,276 - INFO - ======================================================================
+2026-08-01 04:26:48,276 - INFO - 
+======================================================================
+2026-08-01 04:26:48,276 - INFO - PHASE 2: IDEAL RETRAIN (100% forget removed)
+2026-08-01 04:26:48,276 - INFO - ======================================================================
+2026-08-01 04:26:48,276 - INFO - 
+======================================================================
+2026-08-01 04:26:48,276 - INFO - PHASE 3: GRADED RETRAINING
+2026-08-01 04:26:48,278 - INFO - ======================================================================
+2026-08-01 04:26:48,278 - INFO - Skipping retrain_0 (already computed)
+2026-08-01 04:26:48,278 - INFO - Skipping retrain_25 (already computed)
+2026-08-01 04:26:48,278 - INFO - Skipping retrain_50 (already computed)
+2026-08-01 04:26:48,278 - INFO - Skipping retrain_75 (already computed)
+2026-08-01 04:26:48,278 - INFO - 
+======================================================================
+2026-08-01 04:26:48,278 - INFO - PHASE 4: DUALOPTIM+ UNLEARNING (ME+GD)
+2026-08-01 04:26:48,278 - INFO - ======================================================================
+2026-08-01 04:26:48,278 - INFO - 
+DualOptim+ Seed 0:
+2026-08-01 04:26:48,278 - INFO -   Loading baseline model (pre-finetuned)...
+2026-08-01 04:26:48,511 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:26:48,574 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 04:26:56,052 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 04:26:56,132 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 04:27:17,181 - INFO -   Loaded from checkpoint: results/llm_miau_experiment/checkpoints\baseline_seed0.pt
+2026-08-01 04:27:17,181 - INFO -   Applying DualOptim+ unlearning...
+2026-08-01 05:22:37,222 - INFO -   MIA FvR: 1.0000
+2026-08-01 05:23:02,222 - INFO - 
+DualOptim+ Seed 2:
+2026-08-01 05:23:03,535 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 05:23:03,618 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 05:23:13,070 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 05:23:13,147 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 06:14:03,216 - INFO -   MIA FvR: 1.0000
+2026-08-01 06:15:30,295 - INFO - 
+DualOptim+ Seed 1:
+2026-08-01 06:15:30,296 - INFO -   Loading baseline model (pre-finetuned)...
+2026-08-01 06:15:31,473 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 06:15:31,547 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 06:15:39,001 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 06:15:39,073 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 06:15:59,326 - INFO -   Loaded from checkpoint: results/llm_miau_experiment/checkpoints\baseline_seed1.pt
+2026-08-01 06:15:59,326 - INFO -   Applying DualOptim+ unlearning...
+2026-08-01 07:10:18,687 - INFO -   MIA FvR: 1.0000
+2026-08-01 07:12:13,816 - INFO - 
+DualOptim+ Seed 2:
+2026-08-01 07:12:13,816 - INFO -   Loading baseline model (pre-finetuned)...
+2026-08-01 07:12:14,528 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 07:12:14,593 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/config.json "HTTP/1.1 200 OK"
+2026-08-01 07:12:21,245 - INFO - HTTP Request: HEAD https://huggingface.co/locuslab/tofu_ft_phi-1.5/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 07:12:21,312 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/locuslab/tofu_ft_phi-1.5/c34da369771ff53cf722344bc912fd9913f67da7/generation_config.json "HTTP/1.1 200 OK"
+2026-08-01 07:12:37,782 - INFO -   Loaded from checkpoint: results/llm_miau_experiment/checkpoints\baseline_seed2.pt
+2026-08-01 07:12:37,782 - INFO -   Applying DualOptim+ unlearning...
+2026-08-01 08:07:18,536 - INFO -   MIA FvR: 1.0000
+2026-08-01 08:09:18,930 - INFO - 
+======================================================================
+2026-08-01 08:09:18,930 - INFO - PHASE 5: MIAU COMPUTATION
+2026-08-01 08:09:18,930 - INFO - ======================================================================
+2026-08-01 08:09:18,979 - INFO - retrain_0: MIAU = 0.10 +/- 0.00
+2026-08-01 08:09:18,979 - INFO - retrain_25: MIAU = 23.28 +/- 30.68
+2026-08-01 08:09:18,979 - INFO - retrain_50: MIAU = 45.45 +/- 29.95
+2026-08-01 08:09:18,979 - INFO - retrain_75: MIAU = 44.46 +/- 15.68
+2026-08-01 08:09:18,979 - INFO - retrain_100: MIAU = 55.54 +/- 15.68
+2026-08-01 10:11:10,052 - INFO - ======================================================================
+2026-08-01 10:11:10,058 - INFO - LLM-MIAU FULL EXPERIMENT
+2026-08-01 10:11:10,058 - INFO - ======================================================================
+2026-08-01 10:11:10,058 - INFO - Model: locuslab/tofu_ft_phi-1.5
+2026-08-01 10:11:10,058 - INFO - Split: forget01
+2026-08-01 10:11:10,058 - INFO - Seeds: 3
+2026-08-01 10:11:10,058 - INFO - Graded levels: [0.0, 0.25, 0.5, 0.75, 1.0]
+2026-08-01 10:11:10,058 - INFO - Device: cpu
+2026-08-01 10:11:10,058 - INFO - ======================================================================
+2026-08-01 10:11:10,058 - INFO - Loading tokenizer...
+2026-08-01 10:11:11,082 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 10:11:11,149 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/config.json "HTTP/1.1 200 OK"
+2026-08-01 10:11:11,397 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 10:11:11,519 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 10:11:11,806 - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/phi-1_5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-01 10:11:11,882 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/phi-1_5/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-01 10:11:12,095 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-01 10:11:12,312 - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/phi-1_5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-08-01 10:11:12,496 - INFO - Loading data...
+2026-08-01 10:11:12,506 - INFO - Forget set: 15 samples
+2026-08-01 10:11:12,506 - INFO - Retain set: 40 samples
+2026-08-01 10:11:12,506 - INFO - Test set: 30 samples
+2026-08-01 10:11:12,506 - INFO - Train set: 55 samples
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - PHASE 1: BASELINE MODEL (trained on all data)
+2026-08-01 10:11:12,506 - INFO - ======================================================================
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - PHASE 2: IDEAL RETRAIN (100% forget removed)
+2026-08-01 10:11:12,506 - INFO - ======================================================================
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - PHASE 3: GRADED RETRAINING
+2026-08-01 10:11:12,506 - INFO - ======================================================================
+2026-08-01 10:11:12,506 - INFO - Skipping retrain_0 (already computed)
+2026-08-01 10:11:12,506 - INFO - Skipping retrain_25 (already computed)
+2026-08-01 10:11:12,506 - INFO - Skipping retrain_50 (already computed)
+2026-08-01 10:11:12,506 - INFO - Skipping retrain_75 (already computed)
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - PHASE 4: DUALOPTIM+ UNLEARNING (ME+GD)
+2026-08-01 10:11:12,506 - INFO - ======================================================================
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - PHASE 5: MIAU COMPUTATION
+2026-08-01 10:11:12,506 - INFO - ======================================================================
+2026-08-01 10:11:12,506 - INFO - retrain_0: MIAU = 0.10 +/- 0.00
+2026-08-01 10:11:12,506 - INFO - retrain_25: MIAU = 23.28 +/- 30.68
+2026-08-01 10:11:12,506 - INFO - retrain_50: MIAU = 45.45 +/- 29.95
+2026-08-01 10:11:12,506 - INFO - retrain_75: MIAU = 44.46 +/- 15.68
+2026-08-01 10:11:12,506 - INFO - retrain_100: MIAU = 55.54 +/- 15.68
+2026-08-01 10:11:12,506 - INFO - DualOptim+: MIAU = 33.37 +/- 0.00
+2026-08-01 10:11:12,506 - INFO - 
+======================================================================
+2026-08-01 10:11:12,506 - INFO - RESULTS TABLE
+2026-08-01 10:11:12,512 - INFO - ======================================================================
+2026-08-01 10:11:12,512 - INFO - 
+------------------------------------------------------------------------------------------------------------------------
+2026-08-01 10:11:12,512 - INFO - Metric                   Baseline          DualOptim+        Retrain 25%       Retrain 50%       Retrain 75%       Retrain           
+2026-08-01 10:11:12,512 - INFO - ------------------------------------------------------------------------------------------------------------------------
+2026-08-01 10:11:12,512 - INFO - Forget Loss              0.4650 +/- 0.0000 7.5655 +/- 0.1868 0.1112 +/- 0.0137 0.1863 +/- 0.0281 0.2635 +/- 0.0158 0.2955 +/- 0.0130 
+2026-08-01 10:11:12,512 - INFO - Retain Loss              0.4379 +/- 0.0000 0.3930 +/- 0.0397 0.0371 +/- 0.0019 0.0375 +/- 0.0113 0.0344 +/- 0.0075 0.0413 +/- 0.0068 
+2026-08-01 10:11:12,512 - INFO - Test Loss                6.1228 +/- 0.0000 2.5552 +/- 0.0815 5.5877 +/- 0.2355 5.0630 +/- 0.1334 5.5180 +/- 0.1920 5.1346 +/- 0.3052 
+2026-08-01 10:11:12,512 - INFO - MIA (Forget vs Retain)   0.6111 +/- 0.0786 1.0000 +/- 0.0000 0.6111 +/- 0.0786 0.8333 +/- 0.1361 1.0000 +/- 0.0000 0.8889 +/- 0.1571 
+2026-08-01 10:11:12,512 - INFO - MIA (Forget vs Test)     0.9444 +/- 0.0786 1.0000 +/- 0.0000 0.8889 +/- 0.0786 0.8333 +/- 0.0000 0.8889 +/- 0.0786 0.8333 +/- 0.0000 
+2026-08-01 10:11:12,513 - INFO - MIA (Test vs Retain)     1.0000 +/- 0.0000 0.9722 +/- 0.0393 0.9722 +/- 0.0393 0.9444 +/- 0.0393 0.9722 +/- 0.0393 0.9722 +/- 0.0393 
+2026-08-01 10:11:12,513 - INFO - MIA (Train vs Test)      1.0000 +/- 0.0000 0.7222 +/- 0.0393 1.0000 +/- 0.0000 0.9444 +/- 0.0393 1.0000 +/- 0.0000 1.0000 +/- 0.0000 
+2026-08-01 10:11:12,513 - INFO - MIAU                     0.10 +/- 0.00     33.37 +/- 0.00    23.28 +/- 30.68   45.45 +/- 29.95   44.46 +/- 15.68   55.54 +/- 15.68   
+2026-08-01 10:11:12,513 - INFO - ------------------------------------------------------------------------------------------------------------------------
+2026-08-01 10:11:12,513 - INFO - 
+Total time: 0.0 minutes
+2026-08-01 10:11:12,513 - INFO - Results saved to: results/llm_miau_experiment\final_results_20260801_101112.json
